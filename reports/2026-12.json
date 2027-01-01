@@ -139,5 +139,321 @@
     "text": "New sign-ups have received a new set of emails since December 4. It made about $11 for each new subscriber, and the first email earned 91% of that."
    }
   ]
+ },
+ "creators": {
+  "list": [
+   {
+    "name": "@bentley.bbq",
+    "spend": 25183.03,
+    "revenue": 171058.03,
+    "orders": 1115,
+    "ads": 29,
+    "views": 2465780,
+    "reach": 1776472,
+    "clicks": 89131,
+    "posts": [
+     {
+      "name": "Post 20",
+      "ads": 3,
+      "spend": 10815.46,
+      "revenue": 71178.45,
+      "orders": 451,
+      "days": 31
+     },
+     {
+      "name": "Post 115",
+      "ads": 5,
+      "spend": 5375.24,
+      "revenue": 44741.31,
+      "orders": 287,
+      "days": 31
+     },
+     {
+      "name": "Post 121",
+      "ads": 1,
+      "spend": 4539.05,
+      "revenue": 29235.76,
+      "orders": 208,
+      "days": 24
+     },
+     {
+      "name": "Post 117",
+      "ads": 1,
+      "spend": 2573.44,
+      "revenue": 13996.43,
+      "orders": 92,
+      "days": 31
+     },
+     {
+      "name": "Post 125",
+      "ads": 1,
+      "spend": 1190.71,
+      "revenue": 6998.93,
+      "orders": 45,
+      "days": 20
+     },
+     {
+      "name": "Post 21",
+      "ads": 4,
+      "spend": 299.84,
+      "revenue": 2011.92,
+      "orders": 13,
+      "days": 31
+     },
+     {
+      "name": "Post 113",
+      "ads": 1,
+      "spend": 162.1,
+      "revenue": 1519.22,
+      "orders": 11,
+      "days": 31
+     },
+     {
+      "name": "Post 328",
+      "ads": 8,
+      "spend": 47.03,
+      "revenue": 629.88,
+      "orders": 3,
+      "days": 31
+     },
+     {
+      "name": "Post 129",
+      "ads": 1,
+      "spend": 72.62,
+      "revenue": 329.94,
+      "orders": 2,
+      "days": 31
+     },
+     {
+      "name": "Post 23",
+      "ads": 2,
+      "spend": 80.54,
+      "revenue": 251.22,
+      "orders": 2,
+      "days": 31
+     },
+     {
+      "name": "Post 22",
+      "ads": 2,
+      "spend": 27.0,
+      "revenue": 164.97,
+      "orders": 1,
+      "days": 31
+     }
+    ]
+   },
+   {
+    "name": "@svenddiesel",
+    "spend": 16822.8,
+    "revenue": 137674.26,
+    "orders": 917,
+    "ads": 6,
+    "views": 1359833,
+    "reach": 643594,
+    "clicks": 48646,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 4,
+      "spend": 10060.08,
+      "revenue": 91367.05,
+      "orders": 610,
+      "days": 31
+     },
+     {
+      "name": "Post 2",
+      "ads": 2,
+      "spend": 6762.72,
+      "revenue": 46307.21,
+      "orders": 307,
+      "days": 31
+     }
+    ]
+   },
+   {
+    "name": "@eatingwithdani",
+    "spend": 10204.68,
+    "revenue": 74182.98,
+    "orders": 484,
+    "ads": 6,
+    "views": 934437,
+    "reach": 640216,
+    "clicks": 39910,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 5,
+      "spend": 10091.86,
+      "revenue": 73770.65,
+      "orders": 481,
+      "days": 31
+     },
+     {
+      "name": "Post 20",
+      "ads": 1,
+      "spend": 112.82,
+      "revenue": 412.33,
+      "orders": 3,
+      "days": 2
+     }
+    ]
+   },
+   {
+    "name": "@scaleandtailor",
+    "spend": 4811.03,
+    "revenue": 23693.09,
+    "orders": 150,
+    "ads": 7,
+    "views": 286003,
+    "reach": 140484,
+    "clicks": 8040,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 1,
+      "spend": 3560.6,
+      "revenue": 18938.51,
+      "orders": 122,
+      "days": 24
+     },
+     {
+      "name": "Post 39",
+      "ads": 2,
+      "spend": 582.99,
+      "revenue": 2272.48,
+      "orders": 14,
+      "days": 28
+     },
+     {
+      "name": "Post 38",
+      "ads": 2,
+      "spend": 534.01,
+      "revenue": 2223.14,
+      "orders": 12,
+      "days": 12
+     },
+     {
+      "name": "Post 7",
+      "ads": 1,
+      "spend": 50.2,
+      "revenue": 134.97,
+      "orders": 1,
+      "days": 6
+     },
+     {
+      "name": "Post 2",
+      "ads": 1,
+      "spend": 83.23,
+      "revenue": 123.99,
+      "orders": 1,
+      "days": 7
+     }
+    ]
+   },
+   {
+    "name": "@meatdad1",
+    "spend": 2131.71,
+    "revenue": 10428.73,
+    "orders": 65,
+    "ads": 4,
+    "views": 132264,
+    "reach": 70125,
+    "clicks": 4224,
+    "posts": [
+     {
+      "name": "Post 7",
+      "ads": 1,
+      "spend": 1477.42,
+      "revenue": 8051.38,
+      "orders": 50,
+      "days": 28
+     },
+     {
+      "name": "Post 6",
+      "ads": 1,
+      "spend": 305.8,
+      "revenue": 1612.58,
+      "orders": 10,
+      "days": 28
+     },
+     {
+      "name": "Post 5",
+      "ads": 1,
+      "spend": 171.82,
+      "revenue": 449.87,
+      "orders": 3,
+      "days": 31
+     },
+     {
+      "name": "Post 8",
+      "ads": 1,
+      "spend": 176.67,
+      "revenue": 314.9,
+      "orders": 2,
+      "days": 14
+     }
+    ]
+   },
+   {
+    "name": "@Saute_with_trevor",
+    "spend": 108.46,
+    "revenue": 620.83,
+    "orders": 4,
+    "ads": 1,
+    "views": 14928,
+    "reach": 8153,
+    "clicks": 146,
+    "posts": [
+     {
+      "name": "Video",
+      "ads": 1,
+      "spend": 108.46,
+      "revenue": 620.83,
+      "orders": 4,
+      "days": 23
+     }
+    ]
+   },
+   {
+    "name": "@michiganbbqguy",
+    "spend": 125.91,
+    "revenue": 329.94,
+    "orders": 2,
+    "ads": 1,
+    "views": 7395,
+    "reach": 4853,
+    "clicks": 114,
+    "posts": [
+     {
+      "name": "Post 10",
+      "ads": 1,
+      "spend": 125.91,
+      "revenue": 329.94,
+      "orders": 2,
+      "days": 3
+     }
+    ]
+   },
+   {
+    "name": "@iron_fire_cooking",
+    "spend": 29.57,
+    "revenue": 277.4,
+    "orders": 2,
+    "ads": 1,
+    "views": 1966,
+    "reach": 1010,
+    "clicks": 71,
+    "posts": [
+     {
+      "name": "Post 4",
+      "ads": 1,
+      "spend": 29.57,
+      "revenue": 277.4,
+      "orders": 2,
+      "days": 31
+     }
+    ]
+   }
+  ]
  }
 }

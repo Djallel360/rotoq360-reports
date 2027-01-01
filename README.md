@@ -15,10 +15,11 @@ Open the month and select **Copy link**, or write the link yourself:
 |---|---|
 | `#2026-11` | November, overview |
 | `#2026-11/meta` | November, Meta Ads |
+| `#2026-11/creators` | November, Creators |
 | `#2026-11/google` | November, Google Ads |
 | `#2026-11/email` | November, Email and SMS |
 | `#2026` | The full 2026 report |
-| `#2026/meta` | 2026, Meta Ads (also `/google` and `/email`) |
+| `#2026/meta` | 2026, Meta Ads (also `/creators`, `/google` and `/email`) |
 | (nothing) | The newest year |
 
 ## Add a month
@@ -27,6 +28,13 @@ Open the month and select **Copy link**, or write the link yourself:
 3. Add `"2027-01"` to `months` in `reports/index.json`.
 
 The first month of a new year adds that year to the month picker and the home page by itself.
+
+## Creators
+`creators.list` in a month file holds the numbers from that month's Creators Report sheet. Each creator has `name`, `spend`, `revenue`, `orders`, `ads`, `views`, `reach`, `clicks` and `posts`. Rankings, best posts, the three notes and the year totals are worked out from it. To write your own text, add `title`, `notes` or `next` next to `list`.
+
+Use one spelling per creator, or the same person shows up twice. Add `"kind": "brand"` to ads that don't show a creator.
+
+November and December 2025 have a creators report only. They are listed in `creatorsOnly` in `index.json`.
 
 ## The year report
 Totals, quarters and charts add up by themselves from the months. The written parts are in `reports/2026.json`: the story of the year, best sellers, customers, states, holiday season, campaigns, lessons and priorities. Remove any part and its section disappears.

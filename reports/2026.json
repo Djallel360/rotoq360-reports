@@ -158,8 +158,8 @@
   ]
  },
  "worked": [
-  "Partnership campaigns on Meta brought in $6.14 for every $1, and made 63% of Meta sales.",
-  "One creator post, used in four ads, brought in $131,780.",
+  "Creators made 92% of Meta sales. Every $1 spent on their ads brought in $5.44.",
+  "One post by @bentley.bbq brought in $222,848 over 11 months.",
   "Raising the budget in December paid off: $7.33 for every $1 on Meta, and $18.56 on Google.",
   "Welcome emails made 61% of all email and SMS sales.",
   "Two products made 71% of store sales."
@@ -226,29 +226,32 @@
    }
   ],
   "next": "Test new creator videos every month, and reuse the winners in several ads.",
-  "factsTitle": "Campaigns and ads that sold the most",
+  "factsTitle": "Who made these sales",
   "facts": [
    {
-    "value": "63%",
-    "label": "Partnership campaigns",
-    "text": "Their share of Meta sales. Every $1 brought in $6.14."
+    "value": "92%",
+    "label": "Creators",
+    "text": "Their share of Meta sales. See the Creators tab for each one."
    },
    {
-    "value": "$131,780",
-    "label": "Best post, @bentley.bbq",
-    "text": "One post used in four ads. Every $1 brought in $4.68."
+    "value": "$512,923",
+    "label": "Most sales, @bentley.bbq",
+    "text": "Every $1 brought in $5.05."
    },
    {
-    "value": "$11.69",
-    "label": "Best return, @eatingwithdani_",
-    "text": "Sales for every $1 spent on this creator’s ad."
+    "value": "$6.49",
+    "label": "Best return, @svenddiesel",
+    "text": "Sales for every $1, among the creators with the most ads."
    },
    {
-    "value": "40%",
-    "label": "The seven best ads",
-    "text": "Their share of Meta sales. Six came from three creators."
+    "value": "$222,848",
+    "label": "Best post, @bentley.bbq Post 20",
+    "text": "From 1,171 orders. It ran in 11 of the 12 months."
    }
   ]
+ },
+ "creators": {
+  "next": "Keep the three best creators running, and test new ones every month with a small budget."
  },
  "google": {
   "title": "December sold more than the other 11 months combined",

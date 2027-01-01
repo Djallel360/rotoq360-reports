@@ -213,5 +213,305 @@
     "clickRate": 1.4
    }
   ]
+ },
+ "creators": {
+  "list": [
+   {
+    "name": "@svenddiesel",
+    "spend": 2665.79,
+    "revenue": 13474.24,
+    "orders": 69,
+    "ads": 6,
+    "views": 172901,
+    "reach": 89153,
+    "clicks": 4818,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 4,
+      "spend": 2381.56,
+      "revenue": 10970.97,
+      "orders": 57,
+      "days": 30
+     },
+     {
+      "name": "Post 2",
+      "ads": 1,
+      "spend": 218.69,
+      "revenue": 2503.27,
+      "orders": 12,
+      "days": 15
+     },
+     {
+      "name": "Post 9",
+      "ads": 1,
+      "spend": 65.54,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 18
+     }
+    ]
+   },
+   {
+    "name": "@bentley.bbq",
+    "spend": 2541.28,
+    "revenue": 7575.22,
+    "orders": 35,
+    "ads": 35,
+    "views": 213060,
+    "reach": 158409,
+    "clicks": 6338,
+    "posts": [
+     {
+      "name": "Post 20",
+      "ads": 2,
+      "spend": 683.63,
+      "revenue": 3445.69,
+      "orders": 15,
+      "days": 13
+     },
+     {
+      "name": "Post 121",
+      "ads": 7,
+      "spend": 634.83,
+      "revenue": 2048.56,
+      "orders": 9,
+      "days": 20
+     },
+     {
+      "name": "Post 115",
+      "ads": 5,
+      "spend": 265.31,
+      "revenue": 651.41,
+      "orders": 3,
+      "days": 27
+     },
+     {
+      "name": "Post 113",
+      "ads": 1,
+      "spend": 122.1,
+      "revenue": 466.85,
+      "orders": 2,
+      "days": 9
+     },
+     {
+      "name": "Post 116",
+      "ads": 1,
+      "spend": 95.51,
+      "revenue": 352.86,
+      "orders": 2,
+      "days": 22
+     },
+     {
+      "name": "Post 22",
+      "ads": 5,
+      "spend": 248.84,
+      "revenue": 219.95,
+      "orders": 1,
+      "days": 9
+     },
+     {
+      "name": "Post 3",
+      "ads": 1,
+      "spend": 94.33,
+      "revenue": 219.95,
+      "orders": 1,
+      "days": 7
+     },
+     {
+      "name": "Post 117",
+      "ads": 1,
+      "spend": 85.15,
+      "revenue": 169.95,
+      "orders": 1,
+      "days": 16
+     },
+     {
+      "name": "Post 23",
+      "ads": 3,
+      "spend": 72.23,
+      "revenue": 0.0,
+      "orders": 1,
+      "days": 18
+     },
+     {
+      "name": "Post 21",
+      "ads": 4,
+      "spend": 60.87,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 28
+     },
+     {
+      "name": "Post 1",
+      "ads": 1,
+      "spend": 60.31,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 2
+     },
+     {
+      "name": "Post 123",
+      "ads": 1,
+      "spend": 58.73,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 9
+     },
+     {
+      "name": "Post 118",
+      "ads": 1,
+      "spend": 43.27,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 16
+     },
+     {
+      "name": "Post 120",
+      "ads": 1,
+      "spend": 9.19,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 12
+     },
+     {
+      "name": "Post 114",
+      "ads": 1,
+      "spend": 6.98,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 10
+     }
+    ]
+   },
+   {
+    "name": "@meatdad1",
+    "spend": 407.13,
+    "revenue": 2105.23,
+    "orders": 10,
+    "ads": 7,
+    "views": 32147,
+    "reach": 22967,
+    "clicks": 1039,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 2,
+      "spend": 236.0,
+      "revenue": 1400.38,
+      "orders": 7,
+      "days": 15
+     },
+     {
+      "name": "Post 7",
+      "ads": 1,
+      "spend": 94.85,
+      "revenue": 704.85,
+      "orders": 3,
+      "days": 20
+     },
+     {
+      "name": "Post 5",
+      "ads": 2,
+      "spend": 64.19,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 17
+     },
+     {
+      "name": "Post 6",
+      "ads": 1,
+      "spend": 7.71,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 15
+     },
+     {
+      "name": "Post 8",
+      "ads": 1,
+      "spend": 4.38,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 12
+     }
+    ]
+   },
+   {
+    "name": "@iron_fire_cooking",
+    "spend": 53.17,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 4,
+    "views": 3498,
+    "reach": 3102,
+    "clicks": 46,
+    "posts": [
+     {
+      "name": "Post 10",
+      "ads": 1,
+      "spend": 26.65,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 13
+     },
+     {
+      "name": "Post 4",
+      "ads": 2,
+      "spend": 21.63,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 7
+     },
+     {
+      "name": "Post 12",
+      "ads": 1,
+      "spend": 4.89,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 10
+     }
+    ]
+   },
+   {
+    "name": "@Saute_with_trevor",
+    "spend": 36.09,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 2,
+    "views": 2696,
+    "reach": 1847,
+    "clicks": 44,
+    "posts": [
+     {
+      "name": "Video",
+      "ads": 2,
+      "spend": 36.09,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 15
+     }
+    ]
+   },
+   {
+    "name": "@jujuskitchen100",
+    "spend": 11.42,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 1,
+    "views": 876,
+    "reach": 687,
+    "clicks": 21,
+    "posts": [
+     {
+      "name": "Post 5",
+      "ads": 1,
+      "spend": 11.42,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 14
+     }
+    ]
+   }
+  ]
  }
 }

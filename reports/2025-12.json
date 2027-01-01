@@ -1,0 +1,299 @@
+{
+ "month": "2025-12",
+ "creators": {
+  "list": [
+   {
+    "name": "@bentley.bbq",
+    "spend": 3220.12,
+    "revenue": 20746.66,
+    "orders": 121,
+    "ads": 33,
+    "views": 207649,
+    "reach": 165349,
+    "clicks": 7431,
+    "posts": [
+     {
+      "name": "Post 3",
+      "ads": 13,
+      "spend": 1504.98,
+      "revenue": 9740.22,
+      "orders": 60,
+      "days": 25
+     },
+     {
+      "name": "Post 4",
+      "ads": 3,
+      "spend": 947.84,
+      "revenue": 7705.32,
+      "orders": 40,
+      "days": 30
+     },
+     {
+      "name": "Post 1",
+      "ads": 4,
+      "spend": 187.89,
+      "revenue": 1162.64,
+      "orders": 8,
+      "days": 26
+     },
+     {
+      "name": "Post 8",
+      "ads": 3,
+      "spend": 301.85,
+      "revenue": 1122.99,
+      "orders": 6,
+      "days": 17
+     },
+     {
+      "name": "Post 5",
+      "ads": 3,
+      "spend": 61.5,
+      "revenue": 486.67,
+      "orders": 3,
+      "days": 22
+     },
+     {
+      "name": "Post 7",
+      "ads": 3,
+      "spend": 188.43,
+      "revenue": 474.87,
+      "orders": 3,
+      "days": 21
+     },
+     {
+      "name": "Post 6",
+      "ads": 3,
+      "spend": 27.36,
+      "revenue": 53.95,
+      "orders": 1,
+      "days": 18
+     },
+     {
+      "name": "Post 2",
+      "ads": 1,
+      "spend": 0.27,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 7
+     }
+    ]
+   },
+   {
+    "name": "@eatingwithdani",
+    "spend": 1639.89,
+    "revenue": 9332.2,
+    "orders": 54,
+    "ads": 5,
+    "views": 82311,
+    "reach": 56844,
+    "clicks": 4112,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 4,
+      "spend": 1636.27,
+      "revenue": 9332.2,
+      "orders": 54,
+      "days": 28
+     },
+     {
+      "name": "Post 2",
+      "ads": 1,
+      "spend": 3.62,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 14
+     }
+    ]
+   },
+   {
+    "name": "@Saute_with_trevor",
+    "spend": 955.36,
+    "revenue": 4351.44,
+    "orders": 24,
+    "ads": 3,
+    "views": 32129,
+    "reach": 9551,
+    "clicks": 681,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 925.16,
+      "revenue": 4201.47,
+      "orders": 23,
+      "days": 31
+     },
+     {
+      "name": "Video, version CP",
+      "ads": 1,
+      "spend": 19.19,
+      "revenue": 149.97,
+      "orders": 1,
+      "days": 3
+     },
+     {
+      "name": "Video",
+      "ads": 1,
+      "spend": 11.01,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 9
+     }
+    ]
+   },
+   {
+    "name": "@svenddiesel",
+    "spend": 170.87,
+    "revenue": 1517.08,
+    "orders": 9,
+    "ads": 1,
+    "views": 10154,
+    "reach": 5761,
+    "clicks": 549,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 1,
+      "spend": 170.87,
+      "revenue": 1517.08,
+      "orders": 9,
+      "days": 27
+     }
+    ]
+   },
+   {
+    "name": "Good Looking Chicken",
+    "spend": 275.82,
+    "revenue": 697.03,
+    "orders": 5,
+    "ads": 2,
+    "views": 9562,
+    "reach": 4524,
+    "clicks": 239,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 225.58,
+      "revenue": 697.03,
+      "orders": 5,
+      "days": 28
+     },
+     {
+      "name": "Video, version CP",
+      "ads": 1,
+      "spend": 50.24,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 9
+     }
+    ]
+   },
+   {
+    "name": "Squid Tacos",
+    "spend": 61.99,
+    "revenue": 252.85,
+    "orders": 3,
+    "ads": 2,
+    "views": 2639,
+    "reach": 1466,
+    "clicks": 51,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 57.8,
+      "revenue": 252.85,
+      "orders": 3,
+      "days": 19
+     },
+     {
+      "name": "Video, version CP",
+      "ads": 1,
+      "spend": 4.19,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 6
+     }
+    ]
+   },
+   {
+    "name": "Cooking Outdoors",
+    "spend": 114.27,
+    "revenue": 164.97,
+    "orders": 1,
+    "ads": 2,
+    "views": 3653,
+    "reach": 1858,
+    "clicks": 75,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 90.02,
+      "revenue": 164.97,
+      "orders": 1,
+      "days": 17
+     },
+     {
+      "name": "Video, version CP",
+      "ads": 1,
+      "spend": 24.25,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 9
+     }
+    ]
+   },
+   {
+    "name": "@Chucksflavortrain",
+    "spend": 69.8,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 2,
+    "views": 1520,
+    "reach": 1140,
+    "clicks": 45,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 40.39,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 3
+     },
+     {
+      "name": "Video, version CP",
+      "ads": 1,
+      "spend": 29.41,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 3
+     }
+    ]
+   },
+   {
+    "name": "@Zrod94",
+    "spend": 2.43,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 2,
+    "views": 202,
+    "reach": 159,
+    "clicks": 7,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 2,
+      "spend": 2.43,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 16
+     }
+    ]
+   }
+  ]
+ }
+}

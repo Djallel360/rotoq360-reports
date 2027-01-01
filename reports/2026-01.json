@@ -143,5 +143,257 @@
     "text": "59 orders came from email and SMS."
    }
   ]
+ },
+ "creators": {
+  "list": [
+   {
+    "name": "@bentley.bbq",
+    "spend": 4743.95,
+    "revenue": 19773.4,
+    "orders": 105,
+    "ads": 81,
+    "views": 402511,
+    "reach": 323843,
+    "clicks": 13941,
+    "posts": [
+     {
+      "name": "Post 3",
+      "ads": 35,
+      "spend": 2362.2,
+      "revenue": 11349.51,
+      "orders": 60,
+      "days": 29
+     },
+     {
+      "name": "Posts not named in the file",
+      "ads": 0,
+      "spend": 1129.15,
+      "revenue": 5472.21,
+      "orders": 29,
+      "days": 0
+     },
+     {
+      "name": "Post 9",
+      "ads": 3,
+      "spend": 153.42,
+      "revenue": 849.75,
+      "orders": 4,
+      "days": 15
+     },
+     {
+      "name": "Post 11",
+      "ads": 3,
+      "spend": 108.3,
+      "revenue": 719.85,
+      "orders": 3,
+      "days": 17
+     },
+     {
+      "name": "Post 8",
+      "ads": 1,
+      "spend": 190.04,
+      "revenue": 509.87,
+      "orders": 3,
+      "days": 12
+     },
+     {
+      "name": "Post 1",
+      "ads": 13,
+      "spend": 18.43,
+      "revenue": 399.9,
+      "orders": 2,
+      "days": 18
+     },
+     {
+      "name": "Post 12",
+      "ads": 3,
+      "spend": 134.63,
+      "revenue": 179.95,
+      "orders": 1,
+      "days": 17
+     },
+     {
+      "name": "Post 15",
+      "ads": 2,
+      "spend": 96.07,
+      "revenue": 169.96,
+      "orders": 1,
+      "days": 13
+     },
+     {
+      "name": "Post 6",
+      "ads": 3,
+      "spend": 18.34,
+      "revenue": 68.45,
+      "orders": 1,
+      "days": 25
+     },
+     {
+      "name": "Post 16",
+      "ads": 1,
+      "spend": 110.0,
+      "revenue": 53.95,
+      "orders": 1,
+      "days": 9
+     },
+     {
+      "name": "Post 14",
+      "ads": 3,
+      "spend": 168.88,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 15
+     },
+     {
+      "name": "Post 5",
+      "ads": 3,
+      "spend": 125.14,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 23
+     },
+     {
+      "name": "Post 10",
+      "ads": 3,
+      "spend": 89.73,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 12
+     },
+     {
+      "name": "Post 13",
+      "ads": 3,
+      "spend": 39.6,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 14
+     },
+     {
+      "name": "Post 2",
+      "ads": 1,
+      "spend": 0.02,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 2
+     }
+    ]
+   },
+   {
+    "name": "@svenddiesel",
+    "spend": 1859.65,
+    "revenue": 10423.79,
+    "orders": 52,
+    "ads": 12,
+    "views": 125286,
+    "reach": 85315,
+    "clicks": 5555,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 6,
+      "spend": 1462.43,
+      "revenue": 8793.21,
+      "orders": 44,
+      "days": 31
+     },
+     {
+      "name": "Post 2",
+      "ads": 3,
+      "spend": 378.06,
+      "revenue": 1630.58,
+      "orders": 8,
+      "days": 13
+     },
+     {
+      "name": "Post 3",
+      "ads": 3,
+      "spend": 19.16,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 12
+     }
+    ]
+   },
+   {
+    "name": "@eatingwithdani",
+    "spend": 1547.5,
+    "revenue": 6848.9,
+    "orders": 31,
+    "ads": 23,
+    "views": 106188,
+    "reach": 86102,
+    "clicks": 3847,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 23,
+      "spend": 1547.5,
+      "revenue": 6848.9,
+      "orders": 31,
+      "days": 21
+     }
+    ]
+   },
+   {
+    "name": "@Saute_with_trevor",
+    "spend": 54.66,
+    "revenue": 626.86,
+    "orders": 3,
+    "ads": 6,
+    "views": 3740,
+    "reach": 1687,
+    "clicks": 97,
+    "posts": [
+     {
+      "name": "Video",
+      "ads": 6,
+      "spend": 54.66,
+      "revenue": 626.86,
+      "orders": 3,
+      "days": 20
+     }
+    ]
+   },
+   {
+    "name": "Squid Tacos",
+    "spend": 47.93,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 1,
+    "views": 2091,
+    "reach": 1234,
+    "clicks": 44,
+    "posts": [
+     {
+      "name": "Video, version PP",
+      "ads": 1,
+      "spend": 47.93,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 6
+     }
+    ]
+   },
+   {
+    "name": "@Zrod94",
+    "spend": 1.77,
+    "revenue": 0.0,
+    "orders": 0,
+    "ads": 2,
+    "views": 154,
+    "reach": 126,
+    "clicks": 5,
+    "posts": [
+     {
+      "name": "Post 1",
+      "ads": 2,
+      "spend": 1.77,
+      "revenue": 0.0,
+      "orders": 0,
+      "days": 14
+     }
+    ]
+   }
+  ]
  }
 }
