@@ -291,6 +291,15 @@ footer img{display:block;height:34px}
   .months-dlg .in{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
   .grid>*{padding:13px 13px 12px}
 }
+/* back button */
+.back{flex:none;display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;min-width:46px;padding:0 14px;margin-right:-16px;border:0;border-radius:9px;background:var(--navy2);color:#fff;font-weight:500}
+.back:hover{background:#2A3A68}
+.back svg{width:9px;height:14px}
+@media (max-width:1180px){.back{padding:0}.back span,.tabs a span,.acts .w{display:none}}
+@media (max-width:960px){.back{margin-right:-6px}}
+@media (max-width:820px){.when{min-width:0}.when .l{display:none}.when .s{display:inline}}
+@media (max-width:720px){#nav .wrap{gap:8px}.back{margin:0}}
+@media (max-width:380px){.has-tabs #nav .home{display:none}}
 @media (max-width:380px){.grid>*{padding:11px 9px 10px;font-size:20px}.grid small{font-size:14px;white-space:nowrap}}
 @media (max-width:640px){
   body{font-size:16.5px}
@@ -589,14 +598,15 @@ function buildNav(){
   NAV.tab=Object.fromEntries([['overview',['Overview'],'var(--sky)'],['meta',['Meta',' Ads'],'#F0902B'],['google',['Google',' Ads'],'#5B8DF5'],['email',['Email',' and SMS'],'#22B8A8']].map(([k,[a,b],c])=>[k,h('a',{style:'--c:'+c},a,b&&h('span',{},b))]));
   NAV.tabs=h('nav',{class:'tabs','aria-label':'Report sections'},Object.values(NAV.tab));
   NAV.acts=h('div',{class:'acts'});
-  nav.append(h('div',{class:'wrap'},NAV.home,NAV.when,NAV.tabs,NAV.acts));
+  NAV.back=h('button',{class:'back',type:'button','aria-label':'Back',onclick:()=>{if(NAV.n>1)return history.back();NAV.up=true;location.replace('#'+(NAV.now==='overview'?NAV.id.slice(0,4):NAV.id))}},s('svg',{viewBox:'0 0 9 14','aria-hidden':'true'},s('path',{d:'M7.500 1.500 2 7l5.500 5.500',fill:'none',stroke:'currentColor','stroke-width':2.200,'stroke-linecap':'round','stroke-linejoin':'round'})),h('span',{},'Back'));
+  nav.append(h('div',{class:'wrap'},NAV.home,NAV.back,NAV.when,NAV.tabs,NAV.acts));
   NAV.dlg=h('dialog',{class:'months-dlg','aria-label':'Choose a month',onclick:e=>{if(e.target===NAV.dlg)NAV.dlg.close()}});document.body.append(NAV.dlg);
 }
 function setNav(id,tab){ /* id is a month, a year, or nothing */
   nav.hidden=false;const r=DB.m[id];NAV.id=id;NAV.now=tab;
   NAV.long.textContent=r?full(id):id||'Choose a month';NAV.short.textContent=r?short(id)+' '+id.slice(0,4):id||'Months';
   NAV.when.setAttribute('aria-label',`${r?full(id):id||''}. Choose another month`);
-  NAV.tabs.hidden=!r;document.body.classList.toggle('has-tabs',!!r);
+  NAV.tabs.hidden=NAV.back.hidden=!r;document.body.classList.toggle('has-tabs',!!r);
   if(r)for(const k in NAV.tab){const a=NAV.tab[k];a.hidden=k!=='overview'&&!r[k];a.href=url(id,k);if(k===tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
   NAV.acts.replaceChildren(...(id?[pdfBtn(id),copyBtn()]:[]));
 }
@@ -620,8 +630,8 @@ function pdfBtn(id){
   return ready?h('a',{class:'pdf',href:`pdf/${id}.pdf`,download:`${DB.index.client} ${DB.m[id]?full(id):id} report.pdf`,'aria-label':'Download PDF'},label):h('button',{class:'pdf',type:'button','aria-label':'Save as PDF',onclick:()=>window.print()},label)}
 /* last month and the same month last year come first, then every month by year */
 function compare(id,before,redo){
-  const ly=`${id.slice(0,4)-1}${id.slice(4)}`,quick=[before[0]&&[before[0],'last month'],before.includes(ly)&&ly!==before[0]&&[ly,'a year earlier']].filter(Boolean),rest=before.filter(m=>!quick.some(q=>q[0]===m)),op=(m,t)=>h('option',{value:m,selected:m===cmpId},full(m)+(t?`, ${t}`:''));
-  return h('label',{class:'cmp'},'Compared with',h('select',{onchange:e=>{cmpId=e.target.value;redo()}},quick.map(q=>op(...q)),[...new Set(rest.map(m=>m.slice(0,4)))].map(y=>h('optgroup',{label:y},rest.filter(m=>m.startsWith(y)).map(m=>op(m))))))}
+  const ly=`${id.slice(0,4)-1}${id.slice(4)}`,years=[...new Set(before.map(m=>m.slice(0,4)))],op=m=>h('option',{value:m,selected:m===cmpId},full(m)+(m===before[0]?' (month before)':m===ly?' (a year earlier)':''));
+  return h('label',{class:'cmp'},'Compared with',h('select',{onchange:e=>{cmpId=e.target.value;redo()}},years.length>1?years.map(y=>h('optgroup',{label:y},before.filter(m=>m.startsWith(y)).map(op))):before.map(op)))}
 const against=(a,b,l)=>{const q=a/b;return q>=2?[`${nf(q,1).replace(/\.0$/,'')} times`,` the sales of ${l}`]:Math.abs(q-1)<.01?['About the same',` as ${l}`]:[`${nf(Math.abs(q-1)*100)}% ${q>1?'more':'less'}`,` than ${l}`]};
 /* buttons on a computer, one menu on a phone */
 function picker(keys,now,pick,l){
@@ -788,6 +798,7 @@ addEventListener('click',e=>{if(e.target.closest&&e.target.closest('a[href^="#"]
 addEventListener('scroll',()=>{if(here!=null&&!document.querySelector('.pages'))spots[here]=scrollY},{passive:true});
 function route(){
   redraws=[];hideTip();
+  const n=(history.state||{}).n;if(n)NAV.n=n;else{NAV.n=(NAV.n||0)+(NAV.up?0:1);history.replaceState({n:NAV.n},'')}NAV.up=false;
   const at=location.hash,[id,tab='overview']=at.replace(/^#\/?/,'').split('/'),r=DB.m[id],ys=yearsOf(),top=here===at||!clicked&&here!=null?spots[at]||0:0;
   clicked=false;here=null;
   if(tab==='pdf'&&(r||ys.includes(id)))return(r?monthPdf(r):yearPdf(id))();
