@@ -5,7 +5,7 @@
  "store": {
   "sales": 88176.74,
   "orders": 480,
-  "visits": 28468,
+  "visits": 25954,
   "lastYear": {
    "sales": 13193.56,
    "orders": 74
@@ -68,7 +68,8 @@
     "units": 27,
     "sales": 4521
    }
-  ]
+  ],
+  "discount": 11.3
  },
  "meta": {
   "spend": 11795.62,

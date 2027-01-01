@@ -1,0 +1,359 @@
+{
+ "year": "2026",
+ "headline": "December alone made 40% of the year’s sales.",
+ "summary": "Every month beat the same month of 2025. The last three months brought in 53% of sales, led by Black Friday and Christmas.",
+ "story": [
+  {
+   "title": "Strong February",
+   "text": "Store sales jumped to $92,827, and every $1 on Meta brought in $6.05.",
+   "when": "January and February"
+  },
+  {
+   "title": "Steady spring",
+   "text": "Store sales held between $78,677 and $88,435 a month.",
+   "when": "March to May"
+  },
+  {
+   "title": "Summer peak",
+   "text": "Two months made $278,186. Meta ad spend passed $21,000 a month.",
+   "when": "June and July"
+  },
+  {
+   "title": "Slower season",
+   "text": "Three months made $184,003. September was the lowest month.",
+   "when": "August to October"
+  },
+  {
+   "title": "Black Friday and Cyber Monday",
+   "text": "The offer was 25% off. Store sales reached $160,494.",
+   "when": "November"
+  },
+  {
+   "title": "Record month",
+   "text": "Store sales reached $673,682, from 4,480 orders.",
+   "when": "December"
+  }
+ ],
+ "products": [
+  [
+   "Family-Q bundle",
+   4261,
+   768310.48
+  ],
+  [
+   "R-XL",
+   2919,
+   443394.63
+  ],
+  [
+   "R",
+   888,
+   123365.89
+  ],
+  [
+   "PitMaster",
+   419,
+   92065.42
+  ],
+  [
+   "Basic Set V2",
+   622,
+   80129.46
+  ],
+  [
+   "RF",
+   399,
+   64103.22
+  ],
+  [
+   "Sausage Rotisserie",
+   440,
+   16164.39
+  ],
+  [
+   "Basket XL (round)",
+   268,
+   13109.51
+  ]
+ ],
+ "productNote": "Two products, the Family-Q bundle and the R-XL, made 71% of store sales.",
+ "customers": {
+  "newOrders": 9489,
+  "newSales": 1643291.58,
+  "returningOrders": 481,
+  "returningSales": 59281.54,
+  "note": "Only 5% of orders came from someone who had bought before. There is room to grow here in 2027."
+ },
+ "states": [
+  [
+   "Texas",
+   757,
+   125919.76
+  ],
+  [
+   "California",
+   558,
+   103207.77
+  ],
+  [
+   "Florida",
+   567,
+   92860.31
+  ],
+  [
+   "Pennsylvania",
+   443,
+   74587.37
+  ],
+  [
+   "New York",
+   393,
+   67044.58
+  ],
+  [
+   "Ohio",
+   382,
+   63929.72
+  ],
+  [
+   "Georgia",
+   374,
+   62290.88
+  ],
+  [
+   "North Carolina",
+   349,
+   56444.17
+  ]
+ ],
+ "season": {
+  "from": "11-20",
+  "to": "12-31",
+  "highlight": [
+   "11-26",
+   "11-30"
+  ],
+  "highlightName": "Black Friday to Cyber Monday",
+  "facts": [
+   {
+    "value": "$78,068",
+    "label": "Black Friday to Cyber Monday",
+    "text": "494 orders in five days"
+   },
+   {
+    "value": "$388,467",
+    "label": "December 5 to 16",
+    "text": "58% of December sales in 12 days"
+   },
+   {
+    "value": "$38,639",
+    "label": "Best day, December 15",
+    "text": "257 orders"
+   },
+   {
+    "value": "49%",
+    "label": "November and December",
+    "text": "Their share of the year’s sales"
+   }
+  ]
+ },
+ "worked": [
+  "Partnership campaigns on Meta brought in $6.14 for every $1, and made 63% of Meta sales.",
+  "One creator post, used in four ads, brought in $131,780.",
+  "Raising the budget in December paid off: $7.33 for every $1 on Meta, and $18.56 on Google.",
+  "Welcome emails made 61% of all email and SMS sales.",
+  "Two products made 71% of store sales."
+ ],
+ "weaker": [
+  "September had the lowest store sales, and Google brought in only $3.43 for every $1.",
+  "Small Google campaigns brought in $2.10 for every $1, on $8,333 of ads.",
+  "The average order fell from $190 in January to $150 in December, with bigger discounts.",
+  "Only 5% of orders came from returning customers.",
+  "Only 43 first welcome emails went out in September, against 3,003 in December."
+ ],
+ "plan": [
+  {
+   "title": "Add new creators",
+   "text": "Test new partnership videos every month. Reuse the winners in several ads."
+  },
+  {
+   "title": "Prepare December early",
+   "text": "Have budget, stock and ads ready by December 1. Sales peaked from December 5 to 16."
+  },
+  {
+   "title": "Move Google budget",
+   "text": "Shift spend from the small campaigns to Search, bundles and Shopping."
+  },
+  {
+   "title": "Win repeat buyers",
+   "text": "Show accessories and new products to the 9,489 new customers of 2026."
+  },
+  {
+   "title": "Plan for September",
+   "text": "Launch an offer or a product before the slow season."
+  },
+  {
+   "title": "Protect order value",
+   "text": "Lead with bundles and gifts before deeper discounts."
+  },
+  {
+   "title": "Grow email sign-ups",
+   "text": "Check the sign-up form and welcome emails every week. Test new pop-up offers."
+  },
+  {
+   "title": "Check the welcome text",
+   "text": "It made $5,965 up to May 21, then nothing. Confirm that it is still on."
+  },
+  {
+   "title": "Send to active contacts",
+   "text": "In December, 93% more campaign emails brought only 9% more sales."
+  }
+ ],
+ "meta": {
+  "title": "Every $1 brought in $5.57 over the year",
+  "notes": [
+   {
+    "title": "December made 42% of Meta sales",
+    "text": "It used 32% of the year’s Meta budget. Every $1 brought in $7.33, the best month of 2026."
+   },
+   {
+    "title": "Late summer was weaker",
+    "text": "In August, each order cost $52.42 in ads, the most of the year. In December it cost $20.86."
+   },
+   {
+    "title": "Ads were cheaper to show in December",
+    "text": "1,000 views cost $19.04 in July and $11.80 in December, while Meta showed the ads 5.6 million times."
+   }
+  ],
+  "next": "Test new creator videos every month, and reuse the winners in several ads.",
+  "factsTitle": "Campaigns and ads that sold the most",
+  "facts": [
+   {
+    "value": "63%",
+    "label": "Partnership campaigns",
+    "text": "Their share of Meta sales. Every $1 brought in $6.14."
+   },
+   {
+    "value": "$131,780",
+    "label": "Best post, @bentley.bbq",
+    "text": "One post used in four ads. Every $1 brought in $4.68."
+   },
+   {
+    "value": "$11.69",
+    "label": "Best return, @eatingwithdani_",
+    "text": "Sales for every $1 spent on this creator’s ad."
+   },
+   {
+    "value": "40%",
+    "label": "The seven best ads",
+    "text": "Their share of Meta sales. Six came from three creators."
+   }
+  ]
+ },
+ "google": {
+  "title": "December sold more than the other 11 months combined",
+  "notes": [
+   {
+    "title": "Every $1 brought in $13.64",
+    "text": "That is 2.4 times what Meta brought in, on 16% of the year’s ad spend."
+   },
+   {
+    "title": "September was the low point",
+    "text": "Every $1 brought in $3.43. By December it was back to $18.56. January was highest at $18.79, on only $789 of ads."
+   },
+   {
+    "title": "New ad types reached more people",
+    "text": "Shopping and Performance Max ads joined Search in June. The click rate fell from 24% to 2.4%, which is normal with a wider audience."
+   }
+  ],
+  "next": "Move part of the budget from the small campaigns to Search, bundles and Shopping.",
+  "tables": [
+   {
+    "title": "Results by campaign",
+    "head": [
+     "Campaign",
+     "Ad spend",
+     "Sales",
+     "Orders",
+     "Per $1",
+     "Ad cost per order"
+    ],
+    "rows": [
+     [
+      "Search, newer campaign",
+      "$9,368",
+      "$202,962",
+      "1,270",
+      "$21.66",
+      "$7.38"
+     ],
+     [
+      "Search, January to mid-June",
+      "$7,117",
+      "$110,911",
+      "462",
+      "$15.58",
+      "$15.41"
+     ],
+     [
+      "Performance Max and Shopping, three campaigns",
+      "$13,496",
+      "$191,273",
+      "1,215",
+      "$14.17",
+      "$11.10"
+     ],
+     [
+      "Other small campaigns",
+      "$8,333",
+      "$17,469",
+      "109",
+      "$2.10",
+      "$76.73"
+     ]
+    ]
+   }
+  ]
+ },
+ "email": {
+  "title": "Welcome emails made 61% of email and SMS sales",
+  "notes": [
+   {
+    "title": "Welcome emails did most of the work",
+    "text": "They send themselves when someone joins the list. The first welcome email went out 3,003 times in December, and 43 times in September."
+   },
+   {
+    "title": "Sale emails beat newsletters",
+    "text": "Holiday and sale emails brought in three times as much per email. Easter was the best holiday, at $0.28 per email."
+   },
+   {
+    "title": "More emails did not mean more sales",
+    "text": "December had 93% more campaign emails than November, and 9% more sales from them. Automated emails grew 174%."
+   }
+  ],
+  "next": "Get more people onto the list. Check the sign-up form and welcome emails every week, and test new pop-up offers.",
+  "factsTitle": "Moments and messages to remember",
+  "facts": [
+   {
+    "value": "$11",
+    "label": "Sales per new subscriber",
+    "text": "From the new welcome emails, sent since December 4. The first one makes 91% of it."
+   },
+   {
+    "value": "$9,913",
+    "label": "Black Friday to Cyber Monday",
+    "text": "64 orders in five days. Cyber Monday was the best day of the year."
+   },
+   {
+    "value": "7 of 10",
+    "label": "Best days were in December",
+    "text": "All of them between December 3 and 13."
+   },
+   {
+    "value": "$5,965",
+    "label": "Welcome text with a coupon",
+    "text": "Its last sale was on May 21."
+   }
+  ]
+ }
+}

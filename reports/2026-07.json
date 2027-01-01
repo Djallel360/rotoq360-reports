@@ -1,11 +1,11 @@
 {
  "month": "2026-07",
  "headline": "July kept the summer peak at $137,203.",
- "summary": "Orders were level with June at 687. Ad spend rose 13%, and visits reached 55,155.",
+ "summary": "Orders were level with June at 687. Ad spend rose 13%, and visits reached 50,395.",
  "store": {
   "sales": 137203.14,
   "orders": 687,
-  "visits": 55155,
+  "visits": 50395,
   "lastYear": {
    "sales": 6742.62,
    "orders": 44
@@ -69,7 +69,8 @@
     "units": 31,
     "sales": 7709
    }
-  ]
+  ],
+  "discount": 8.2
  },
  "meta": {
   "spend": 23791,
