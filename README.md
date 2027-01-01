@@ -30,9 +30,9 @@ Open the month and select **Copy link**, or write the link yourself:
 The first month of a new year adds that year to the month picker and the home page by itself.
 
 ## Creators
-`creators.list` in a month file holds the numbers from that month's Creators Report sheet. Each creator has `name`, `spend`, `revenue`, `orders`, `ads`, `views`, `reach`, `clicks` and `posts`. Rankings, best posts, the three notes and the year totals are worked out from it. To write your own text, add `title`, `notes` or `next` next to `list`.
+`creators.list` in a month file holds the numbers from that month's Creators Report sheet. Each creator has `name`, `spend`, `revenue`, `orders`, `ads`, `views`, `reach`, `clicks` and `posts`. The tables, graphs and year totals are worked out from it.
 
-Use one spelling per creator, or the same person shows up twice. Add `"kind": "brand"` to ads that don't show a creator.
+Use one spelling per creator, or the same person shows up twice. Add `"kind": "brand"` to ads that don't show a creator, such as `@C17`, to keep them off the "Creators behind the Meta ads" list.
 
 November and December 2025 have a creators report only. They are listed in `creatorsOnly` in `index.json`.
 

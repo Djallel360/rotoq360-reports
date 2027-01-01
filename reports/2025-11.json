@@ -85,7 +85,7 @@
     "clicks": 184,
     "posts": [
      {
-      "name": "Video, version CP",
+      "name": "AD1 Video, CP",
       "ads": 1,
       "spend": 215.55,
       "revenue": 693.82,
@@ -93,7 +93,7 @@
       "days": 5
      },
      {
-      "name": "Video, version PP",
+      "name": "AD1 Video, PP",
       "ads": 1,
       "spend": 40.69,
       "revenue": 149.97,
@@ -209,7 +209,7 @@
     "clicks": 40,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 27.54,
       "revenue": 153.97,
@@ -217,7 +217,7 @@
       "days": 5
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 40.34,
       "revenue": 0.0,
@@ -237,7 +237,7 @@
     "clicks": 43,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 32.26,
       "revenue": 0.0,
@@ -245,7 +245,7 @@
       "days": 5
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 29.6,
       "revenue": 0.0,
@@ -265,7 +265,7 @@
     "clicks": 24,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 25.82,
       "revenue": 0.0,
@@ -273,7 +273,7 @@
       "days": 5
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 14.9,
       "revenue": 0.0,
@@ -293,7 +293,7 @@
     "clicks": 11,
     "posts": [
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 11.2,
       "revenue": 0.0,
@@ -301,7 +301,7 @@
       "days": 5
      },
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 10.51,
       "revenue": 0.0,

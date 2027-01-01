@@ -423,7 +423,7 @@
     "clicks": 51,
     "posts": [
      {
-      "name": "Video",
+      "name": "Video, no name",
       "ads": 2,
       "spend": 29.16,
       "revenue": 169.95,
@@ -533,7 +533,7 @@
     ]
    },
    {
-    "name": "@rotoq360, own account",
+    "name": "@rotoq360",
     "kind": "brand",
     "spend": 4.65,
     "revenue": 0.0,

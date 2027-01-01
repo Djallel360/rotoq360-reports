@@ -165,7 +165,7 @@
       "days": 29
      },
      {
-      "name": "Posts not named in the file",
+      "name": "No name",
       "ads": 0,
       "spend": 1129.15,
       "revenue": 5472.21,
@@ -345,7 +345,7 @@
     "clicks": 97,
     "posts": [
      {
-      "name": "Video",
+      "name": "Video, PP - Copy",
       "ads": 6,
       "spend": 54.66,
       "revenue": 626.86,
@@ -365,7 +365,7 @@
     "clicks": 44,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 47.93,
       "revenue": 0.0,

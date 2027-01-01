@@ -117,7 +117,7 @@
     "clicks": 681,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 925.16,
       "revenue": 4201.47,
@@ -125,7 +125,7 @@
       "days": 31
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 19.19,
       "revenue": 149.97,
@@ -133,7 +133,7 @@
       "days": 3
      },
      {
-      "name": "Video",
+      "name": "Video, PP - Copy",
       "ads": 1,
       "spend": 11.01,
       "revenue": 0.0,
@@ -173,7 +173,7 @@
     "clicks": 239,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 225.58,
       "revenue": 697.03,
@@ -181,7 +181,7 @@
       "days": 28
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 50.24,
       "revenue": 0.0,
@@ -201,7 +201,7 @@
     "clicks": 51,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 57.8,
       "revenue": 252.85,
@@ -209,7 +209,7 @@
       "days": 19
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 4.19,
       "revenue": 0.0,
@@ -229,7 +229,7 @@
     "clicks": 75,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "Video, PP",
       "ads": 1,
       "spend": 90.02,
       "revenue": 164.97,
@@ -237,7 +237,7 @@
       "days": 17
      },
      {
-      "name": "Video, version CP",
+      "name": "Video, CP",
       "ads": 1,
       "spend": 24.25,
       "revenue": 0.0,
@@ -257,7 +257,7 @@
     "clicks": 45,
     "posts": [
      {
-      "name": "Video, version PP",
+      "name": "AD1 Video, PP",
       "ads": 1,
       "spend": 40.39,
       "revenue": 0.0,
@@ -265,7 +265,7 @@
       "days": 3
      },
      {
-      "name": "Video, version CP",
+      "name": "AD1 Video, CP",
       "ads": 1,
       "spend": 29.41,
       "revenue": 0.0,
