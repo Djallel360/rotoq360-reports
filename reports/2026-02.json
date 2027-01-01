@@ -1,0 +1,139 @@
+{
+ "month": "2026-02",
+ "headline": "Sales jumped 60% to $92,827.",
+ "summary": "Orders rose from 306 to 463 and visits nearly doubled. Every $1 on Meta brought in $6.05, on a smaller budget than January.",
+ "store": {
+  "sales": 92827.21,
+  "orders": 463,
+  "visits": 40009,
+  "lastYear": {
+   "sales": 10973.46,
+   "orders": 66
+  },
+  "days": [
+   4482.87,
+   3116.45,
+   1759.48,
+   4416.69,
+   1805.54,
+   2083.75,
+   4411.94,
+   7390.76,
+   4979.7,
+   4858.6,
+   3534.39,
+   2736.63,
+   2230.51,
+   2274.43,
+   4042.57,
+   2230.34,
+   2762.95,
+   1917.32,
+   3838.71,
+   2592.05,
+   4897.13,
+   4328.27,
+   2282.36,
+   2463.28,
+   2587.44,
+   1823.87,
+   5131.12,
+   1848.06
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 219,
+    "sales": 44172
+   },
+   {
+    "name": "R-XL",
+    "units": 135,
+    "sales": 23467
+   },
+   {
+    "name": "PitMaster",
+    "units": 39,
+    "sales": 9266
+   },
+   {
+    "name": "RF",
+    "units": 27,
+    "sales": 4805
+   },
+   {
+    "name": "R",
+    "units": 21,
+    "sales": 3341
+   }
+  ]
+ },
+ "meta": {
+  "spend": 8639.35,
+  "revenue": 52308.65,
+  "orders": 266,
+  "cpm": 11.57,
+  "ctr": 3.27,
+  "title": "Ad spend down 12%, sales up 23%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $6.05",
+    "text": "In January it was $4.35. Ad spend went from $9,773 to $8,639, and sales from $42,497 to $52,309."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $32.48 of ads, against $45.04 in January. The price of 1,000 ad views fell to $11.57."
+   },
+   {
+    "title": "More orders, worth $197 each",
+    "text": "The ads brought in 266 orders. January had 217, worth $196 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 1896.53,
+  "revenue": 19496.08,
+  "orders": 107,
+  "cpc": 0.59,
+  "ctr": 29.71,
+  "title": "Ad spend up 140%, sales up 32%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $10.28",
+    "text": "In January it was $18.79. Ad spend went from $789 to $1,897, and sales from $14,821 to $19,496."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $17.72 of ads, against $15.17 in January. The price of a click fell to $0.59."
+   },
+   {
+    "title": "More orders, worth $182 each",
+    "text": "The ads brought in 107 orders. January had 52, worth $285 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 8157.25,
+  "smsRevenue": 0,
+  "emailOrders": 46,
+  "smsOrders": 0,
+  "received": 3481,
+  "openRate": 76.13,
+  "clickRate": 8.22,
+  "unsubRate": 0.52,
+  "spend": 390,
+  "flowRevenue": 8157.25,
+  "campaignRevenue": 0,
+  "title": "Automated messages only, no campaigns",
+  "notes": [
+   {
+    "title": "No campaigns this month",
+    "text": "All sales came from automated emails. Texts made no sales."
+   },
+   {
+    "title": "Orders averaged $177",
+    "text": "46 orders came from email and SMS."
+   }
+  ]
+ }
+}

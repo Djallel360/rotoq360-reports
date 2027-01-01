@@ -1,0 +1,213 @@
+{
+ "month": "2026-06",
+ "headline": "Sales rose 79% as Meta spend more than doubled.",
+ "summary": "The summer push started. Store sales reached $140,982 from 689 orders, with $23,135 spent on ads.",
+ "store": {
+  "sales": 140982.36,
+  "orders": 689,
+  "visits": 44701,
+  "lastYear": {
+   "sales": 20322.19,
+   "orders": 118
+  },
+  "days": [
+   3251.13,
+   2494.73,
+   2761.4,
+   3330.98,
+   3332.64,
+   3382.3,
+   4737.12,
+   4042.02,
+   4113.18,
+   4694.71,
+   5543.98,
+   6352.49,
+   4297.69,
+   5399.46,
+   3827.11,
+   4768.87,
+   7519.53,
+   3458.29,
+   5502.71,
+   5676.16,
+   5800.34,
+   3884.56,
+   3607.47,
+   5516.07,
+   5057.57,
+   6090.31,
+   6504.14,
+   6886.88,
+   5116.27,
+   4032.25
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 261,
+    "sales": 56743
+   },
+   {
+    "name": "R-XL",
+    "units": 216,
+    "sales": 38456
+   },
+   {
+    "name": "R",
+    "units": 65,
+    "sales": 10933
+   },
+   {
+    "name": "RF",
+    "units": 57,
+    "sales": 10454
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 54,
+    "sales": 8067
+   }
+  ]
+ },
+ "meta": {
+  "spend": 21531.82,
+  "revenue": 99013.65,
+  "orders": 471,
+  "cpm": 16.2,
+  "ctr": 3.65,
+  "title": "Ad spend up 120%, sales up 96%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $4.60",
+    "text": "In May it was $5.17. Ad spend went from $9,780 to $21,532, and sales from $50,545 to $99,014."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $45.72 of ads, against $40.41 in May. The price of 1,000 ad views rose to $16.20."
+   },
+   {
+    "title": "More orders, worth $210 each",
+    "text": "The ads brought in 471 orders. May had 242, worth $209 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 1603.49,
+  "revenue": 23735.01,
+  "orders": 89,
+  "cpc": 0.98,
+  "ctr": 2.62,
+  "title": "Ad spend up 28%, sales up 10%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $14.80",
+    "text": "In May it was $17.15. Ad spend went from $1,256 to $1,603, and sales from $21,532 to $23,735."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $18.02 of ads, against $17.20 in May. The price of a click fell to $0.98."
+   },
+   {
+    "title": "More orders, worth $267 each",
+    "text": "The ads brought in 89 orders. May had 73, worth $295 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 7552.87,
+  "smsRevenue": 1085.68,
+  "emailOrders": 42,
+  "smsOrders": 7,
+  "received": 14686,
+  "openRate": 76.35,
+  "clickRate": 3.34,
+  "unsubRate": 0.24,
+  "spend": 390,
+  "flowRevenue": 7512,
+  "campaignRevenue": 1127,
+  "title": "Welcome emails carried the month",
+  "notes": [
+   {
+    "title": "Father’s Day",
+    "text": "The Father’s Day emails made $1,127."
+   },
+   {
+    "title": "Top email",
+    "text": "“Welcome Series, Email #1” made $5,297, or 61% of sales, from 654 emails."
+   },
+   {
+    "title": "Texts added $1,086",
+    "text": "That was 13% of sales, from 7 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 5297,
+    "received": 654,
+    "openRate": 70.8,
+    "clickRate": 14.8
+   },
+   {
+    "name": "Father’s Day, June 11",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 885,
+    "received": 3475,
+    "openRate": 78.3,
+    "clickRate": 3.5
+   },
+   {
+    "name": "Automated text #1",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 464
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 401
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 297,
+    "received": 108,
+    "openRate": 72.2,
+    "clickRate": 3.7
+   },
+   {
+    "name": "Father’s Day, Email 3",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 241,
+    "received": 3538,
+    "openRate": 75.8,
+    "clickRate": 1.9
+   },
+   {
+    "name": "Welcome Series, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 224,
+    "received": 743,
+    "openRate": 52.2,
+    "clickRate": 2.2
+   },
+   {
+    "name": "Browse Abandonment, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 220,
+    "received": 100,
+    "openRate": 64.0,
+    "clickRate": 6.0
+   }
+  ]
+ }
+}

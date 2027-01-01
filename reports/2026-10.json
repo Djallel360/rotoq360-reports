@@ -1,0 +1,220 @@
+{
+ "month": "2026-10",
+ "headline": "Sales recovered 40% to $61,918.",
+ "summary": "Orders rose from 229 to 359 on nearly the same ad budget. Every $1 on Meta brought in $5.05, and Halloween emails nearly tripled email sales.",
+ "store": {
+  "sales": 61917.78,
+  "orders": 359,
+  "visits": 30878,
+  "lastYear": {
+   "sales": 12079.71,
+   "orders": 73
+  },
+  "days": [
+   995.68,
+   1729.18,
+   2689.31,
+   1427.55,
+   2349.94,
+   1126.6,
+   1803.91,
+   1472.3,
+   1144.96,
+   2605.4,
+   3534.72,
+   1247.02,
+   1604.57,
+   1004.75,
+   1027.14,
+   1018.04,
+   1776.26,
+   1423.77,
+   1165.63,
+   2260.73,
+   2564.64,
+   1511.62,
+   2611.24,
+   3166.29,
+   2944.07,
+   2111.7,
+   2052.31,
+   2893.11,
+   1744.12,
+   4021.25,
+   2889.97
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 136,
+    "sales": 25406
+   },
+   {
+    "name": "R-XL",
+    "units": 98,
+    "sales": 15840
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 39,
+    "sales": 5057
+   },
+   {
+    "name": "PitMaster",
+    "units": 18,
+    "sales": 4064
+   },
+   {
+    "name": "R",
+    "units": 23,
+    "sales": 3389
+   }
+  ]
+ },
+ "meta": {
+  "spend": 6830.16,
+  "revenue": 34476.3,
+  "orders": 198,
+  "cpm": 12.06,
+  "ctr": 3.35,
+  "title": "Ad spend up 21%, sales up 55%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $5.05",
+    "text": "In September it was $3.95. Ad spend went from $5,655 to $6,830, and sales from $22,309 to $34,476."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $34.50 of ads, against $51.41 in September. The price of 1,000 ad views fell to $12.06."
+   },
+   {
+    "title": "More orders, worth $174 each",
+    "text": "The ads brought in 198 orders. September had 110, worth $203 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 2677.66,
+  "revenue": 17492.54,
+  "orders": 106,
+  "cpc": 0.89,
+  "ctr": 1.9,
+  "title": "Ad spend down 23%, sales up 47%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $6.53",
+    "text": "In September it was $3.43. Ad spend went from $3,461 to $2,678, and sales from $11,872 to $17,493."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $25.26 of ads, against $54.94 in September. The price of a click fell to $0.89."
+   },
+   {
+    "title": "More orders, worth $165 each",
+    "text": "The ads brought in 106 orders. September had 63, worth $188 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 7246.6,
+  "smsRevenue": 283.7,
+  "flowRevenue": 4034.4,
+  "campaignRevenue": 3495.9,
+  "emailOrders": 43,
+  "smsOrders": 4,
+  "received": 66760,
+  "openRate": 83.0,
+  "clickRate": 2.12,
+  "unsubRate": 0.2,
+  "spend": 390,
+  "title": "Halloween and welcome emails led the recovery",
+  "notes": [
+   {
+    "title": "Halloween brought people back",
+    "text": "Four Halloween emails made $2,457. That is 70% of the sales from campaigns."
+   },
+   {
+    "title": "The welcome email earned the most",
+    "text": "Every new sign-up gets it. It made $2,841 from only 196 emails, or about $14.50 each."
+   },
+   {
+    "title": "Texts stayed small",
+    "text": "They brought in $284 from 4 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1 (until Oct 22)",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 1479,
+    "received": 74,
+    "openRate": 102.7,
+    "clickRate": 48.6
+   },
+   {
+    "name": "Welcome Series, Email #1 (since Oct 23)",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 1362,
+    "received": 122,
+    "openRate": 63.1,
+    "clickRate": 15.6
+   },
+   {
+    "name": "Halloween Pre-Launch + Offer Teaser",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 764,
+    "received": 8245,
+    "openRate": 79.5,
+    "clickRate": 2.9
+   },
+   {
+    "name": "Halloween Launch, Remaining Emails",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 760,
+    "received": 6595,
+    "openRate": 80.7,
+    "clickRate": 1.9
+   },
+   {
+    "name": "Halloween Teaser",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 587,
+    "received": 8354,
+    "openRate": 82.4,
+    "clickRate": 1.9
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 353,
+    "received": 59,
+    "openRate": 61.0,
+    "clickRate": 13.6
+   },
+   {
+    "name": "Halloween Final Push",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 346,
+    "received": 7726,
+    "openRate": 58.5,
+    "clickRate": 0.9
+   },
+   {
+    "name": "Newsletter, Week 2",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 329,
+    "received": 8440,
+    "openRate": 81.5,
+    "clickRate": 1.6
+   }
+  ]
+ }
+}

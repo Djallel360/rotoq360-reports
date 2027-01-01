@@ -1,0 +1,214 @@
+{
+ "month": "2026-05",
+ "headline": "Sales eased 11% to $78,677.",
+ "summary": "Orders fell from 480 to 393, while the average order rose to $200. Every $1 on Google brought in more than $17.",
+ "store": {
+  "sales": 78676.88,
+  "orders": 393,
+  "visits": 31220,
+  "lastYear": {
+   "sales": 15536.78,
+   "orders": 95
+  },
+  "days": [
+   3165.77,
+   2251.88,
+   3988.78,
+   2074.88,
+   2094.3,
+   1399.91,
+   2435.15,
+   1612.25,
+   3645.11,
+   1337.63,
+   1404.58,
+   2617.89,
+   1745.0,
+   2304.0,
+   2775.1,
+   3882.02,
+   4595.48,
+   2960.85,
+   3258.3,
+   885.06,
+   2314.87,
+   3096.4,
+   4374.68,
+   3782.54,
+   2374.45,
+   2535.95,
+   1324.45,
+   1755.0,
+   1189.8,
+   2573.4,
+   2921.4
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 182,
+    "sales": 37154
+   },
+   {
+    "name": "R-XL",
+    "units": 108,
+    "sales": 18108
+   },
+   {
+    "name": "RF",
+    "units": 27,
+    "sales": 4692
+   },
+   {
+    "name": "PitMaster",
+    "units": 18,
+    "sales": 4332
+   },
+   {
+    "name": "R",
+    "units": 25,
+    "sales": 3971
+   }
+  ]
+ },
+ "meta": {
+  "spend": 9779.73,
+  "revenue": 50544.79,
+  "orders": 242,
+  "cpm": 13.0,
+  "ctr": 3.93,
+  "title": "Ad spend down 17%, sales down 17%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $5.17",
+    "text": "In April it was $5.15. Ad spend went from $11,796 to $9,780, and sales from $60,761 to $50,545."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $40.41 of ads, against $36.86 in April. The price of 1,000 ad views fell to $13.00."
+   },
+   {
+    "title": "Fewer orders, worth $209 each",
+    "text": "The ads brought in 242 orders. April had 320, worth $190 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 1255.52,
+  "revenue": 21532.16,
+  "orders": 73,
+  "cpc": 1.14,
+  "ctr": 15.3,
+  "title": "Ad spend up 3%, sales up 1%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $17.15",
+    "text": "In April it was $17.49. Ad spend went from $1,215 to $1,256, and sales from $21,257 to $21,532."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $17.20 of ads, against $15.99 in April. The price of a click rose to $1.14."
+   },
+   {
+    "title": "Fewer orders, worth $295 each",
+    "text": "The ads brought in 73 orders. April had 76, worth $280 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 8565.07,
+  "smsRevenue": 3256.03,
+  "emailOrders": 45,
+  "smsOrders": 18,
+  "received": 19306,
+  "openRate": 79.26,
+  "clickRate": 4.07,
+  "unsubRate": 0.17,
+  "spend": 390,
+  "flowRevenue": 9423,
+  "campaignRevenue": 2398,
+  "title": "Mother’s Day, Memorial Day and a restock",
+  "notes": [
+   {
+    "title": "Three reasons to write",
+    "text": "Mother’s Day, Memorial Day and a restock email made $2,398 together."
+   },
+   {
+    "title": "Top email",
+    "text": "“Welcome Series, Email #1” made $4,163, or 35% of sales, from 404 emails."
+   },
+   {
+    "title": "Texts added $3,256",
+    "text": "That was 28% of sales, from 18 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 4163,
+    "received": 404,
+    "openRate": 85.1,
+    "clickRate": 11.6
+   },
+   {
+    "name": "Welcome coupon text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 2613
+   },
+   {
+    "name": "Browse Abandonment, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 842,
+    "received": 125,
+    "openRate": 60.8,
+    "clickRate": 11.2
+   },
+   {
+    "name": "Restock Email",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 790,
+    "received": 492,
+    "openRate": 57.7,
+    "clickRate": 4.9
+   },
+   {
+    "name": "Memorial Day, Email 1",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 571,
+    "received": 3058,
+    "openRate": 85.0,
+    "clickRate": 7.0
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 512,
+    "received": 109,
+    "openRate": 62.4,
+    "clickRate": 11.0
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 440
+   },
+   {
+    "name": "Mother’s Day, Email 3",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 413,
+    "received": 2998,
+    "openRate": 80.2,
+    "clickRate": 2.6
+   }
+  ]
+ }
+}

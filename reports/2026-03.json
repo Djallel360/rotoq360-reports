@@ -1,0 +1,214 @@
+{
+ "month": "2026-03",
+ "headline": "Sales held close to February at $88,435.",
+ "summary": "Orders grew to 485 while the average order got smaller. Email sent its first campaigns of the year, for St Patrick’s Day and Easter.",
+ "store": {
+  "sales": 88435.07,
+  "orders": 485,
+  "visits": 28174,
+  "lastYear": {
+   "sales": 16880.56,
+   "orders": 94
+  },
+  "days": [
+   3466.76,
+   1865.32,
+   2956.15,
+   2770.61,
+   3236.53,
+   3160.77,
+   4252.3,
+   3263.64,
+   2428.39,
+   1951.46,
+   2671.86,
+   2730.07,
+   2191.9,
+   1966.88,
+   2323.41,
+   1080.76,
+   2359.45,
+   2587.9,
+   3793.97,
+   2936.23,
+   5181.4,
+   3483.12,
+   1730.09,
+   1134.21,
+   3088.0,
+   2728.07,
+   2569.62,
+   2697.12,
+   5432.05,
+   3271.75,
+   3125.28
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 246,
+    "sales": 49841
+   },
+   {
+    "name": "R-XL",
+    "units": 90,
+    "sales": 15801
+   },
+   {
+    "name": "PitMaster",
+    "units": 20,
+    "sales": 4946
+   },
+   {
+    "name": "R",
+    "units": 28,
+    "sales": 4503
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 27,
+    "sales": 3956
+   }
+  ]
+ },
+ "meta": {
+  "spend": 9588.05,
+  "revenue": 53672.18,
+  "orders": 282,
+  "cpm": 11.74,
+  "ctr": 2.79,
+  "title": "Ad spend up 11%, sales up 3%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $5.60",
+    "text": "In February it was $6.05. Ad spend went from $8,639 to $9,588, and sales from $52,309 to $53,672."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $34.00 of ads, against $32.48 in February. The price of 1,000 ad views rose to $11.74."
+   },
+   {
+    "title": "More orders, worth $190 each",
+    "text": "The ads brought in 282 orders. February had 266, worth $197 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 1009.54,
+  "revenue": 16448.54,
+  "orders": 99,
+  "cpc": 0.81,
+  "ctr": 27.85,
+  "title": "Ad spend down 47%, sales down 16%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $16.29",
+    "text": "In February it was $10.28. Ad spend went from $1,897 to $1,010, and sales from $19,496 to $16,449."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $10.20 of ads, against $17.72 in February. The price of a click rose to $0.81."
+   },
+   {
+    "title": "Fewer orders, worth $166 each",
+    "text": "The ads brought in 99 orders. February had 107, worth $182 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 9827.17,
+  "smsRevenue": 2338.48,
+  "emailOrders": 58,
+  "smsOrders": 14,
+  "received": 13648,
+  "openRate": 60.22,
+  "clickRate": 5.33,
+  "unsubRate": 0.26,
+  "spend": 390,
+  "flowRevenue": 10080,
+  "campaignRevenue": 2085,
+  "title": "First campaigns of the year",
+  "notes": [
+   {
+    "title": "Campaigns started",
+    "text": "St Patrick’s Day and the Easter teaser made $2,085, or 17% of sales."
+   },
+   {
+    "title": "Top email",
+    "text": "“Welcome Series, Email #1” made $5,658, or 47% of sales, from 452 emails."
+   },
+   {
+    "title": "Texts added $2,338",
+    "text": "That was 19% of sales, from 14 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 5658,
+    "received": 452,
+    "openRate": 75.9,
+    "clickRate": 26.1
+   },
+   {
+    "name": "Welcome coupon text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 1998
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 812,
+    "received": 113,
+    "openRate": 75.2,
+    "clickRate": 10.6
+   },
+   {
+    "name": "St Patrick’s, Email 2",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 809,
+    "received": 2808,
+    "openRate": 70.2,
+    "clickRate": 7.5
+   },
+   {
+    "name": "Easter Weekend Teaser",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 662,
+    "received": 2814,
+    "openRate": 56.8,
+    "clickRate": 3.0
+   },
+   {
+    "name": "Abandoned Checkout, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 457,
+    "received": 114,
+    "openRate": 65.8,
+    "clickRate": 6.1
+   },
+   {
+    "name": "St Patrick’s Launch",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 308,
+    "received": 2810,
+    "openRate": 65.8,
+    "clickRate": 4.8
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 287
+   }
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "month": "2026-09",
+ "headline": "The quietest month of 2026.",
+ "summary": "Store sales were $44,094 from 229 orders. Meta spend was less than half of August’s, and every $1 on Google brought in $3.43, the least of the year.",
+ "store": {
+  "sales": 44094.04,
+  "orders": 229,
+  "visits": 26339,
+  "lastYear": {
+   "sales": 7070.82,
+   "orders": 41
+  },
+  "days": [
+   1590.12,
+   1215.54,
+   1004.88,
+   1232.28,
+   1377.04,
+   1775.55,
+   1093.36,
+   1288.31,
+   1303.27,
+   1173.67,
+   1768.53,
+   1182.96,
+   1858.55,
+   2173.51,
+   579.85,
+   1482.84,
+   2508.7,
+   846.69,
+   1821.48,
+   1552.05,
+   935.37,
+   2018.99,
+   1602.5,
+   2211.97,
+   499.85,
+   1664.35,
+   1449.55,
+   1351.38,
+   1266.19,
+   2264.71
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 81,
+    "sales": 16788
+   },
+   {
+    "name": "R-XL",
+    "units": 71,
+    "sales": 12404
+   },
+   {
+    "name": "PitMaster",
+    "units": 17,
+    "sales": 4239
+   },
+   {
+    "name": "R",
+    "units": 14,
+    "sales": 2311
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 11,
+    "sales": 1652
+   }
+  ]
+ },
+ "meta": {
+  "spend": 5654.98,
+  "revenue": 22309.13,
+  "orders": 110,
+  "cpm": 13.39,
+  "ctr": 2.89,
+  "title": "Ad spend down 59%, sales down 58%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $3.95",
+    "text": "In August it was $3.85. Ad spend went from $13,734 to $5,655, and sales from $52,876 to $22,309."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $51.41 of ads, against $52.42 in August. The price of 1,000 ad views fell to $13.39."
+   },
+   {
+    "title": "Fewer orders, worth $203 each",
+    "text": "The ads brought in 110 orders. August had 262, worth $202 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 3461.26,
+  "revenue": 11872.07,
+  "orders": 63,
+  "cpc": 0.94,
+  "ctr": 1.46,
+  "title": "Ad spend up 5%, sales down 44%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $3.43",
+    "text": "In August it was $6.42. Ad spend went from $3,300 to $3,461, and sales from $21,190 to $11,872. That was the lowest return of the year so far."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $54.94 of ads, against $28.95 in August. The price of a click rose to $0.94."
+   },
+   {
+    "title": "Fewer orders, worth $188 each",
+    "text": "The ads brought in 63 orders. August had 114, worth $186 each."
+   }
+  ]
+ },
+ "email": {
+  "emailOrders": 10,
+  "smsOrders": 2,
+  "received": 45023,
+  "openRate": 72.3,
+  "clickRate": 2.05,
+  "unsubRate": 0.27,
+  "spend": 390,
+  "emailRevenue": 2131.5,
+  "smsRevenue": 400,
+  "flowRevenue": 1550,
+  "campaignRevenue": 981,
+  "title": "The slowest month of the year",
+  "notes": [
+   {
+    "title": "Newsletters, not sales",
+    "text": "Newsletters and the Cooking Challenge made $981, or 39% of sales."
+   },
+   {
+    "title": "Top email",
+    "text": "“Newsletter, Week 1” made $512, or 20% of sales, from 9,114 emails."
+   },
+   {
+    "title": "Texts added $400",
+    "text": "That was 16% of sales, from 2 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Newsletter, Week 1",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 512,
+    "received": 9114,
+    "openRate": 81.9,
+    "clickRate": 2.7
+   },
+   {
+    "name": "Welcome Series, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 429,
+    "received": 44,
+    "openRate": 100.0,
+    "clickRate": 15.9
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 400
+   },
+   {
+    "name": "Newsletter, Week 2",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 384,
+    "received": 8916,
+    "openRate": 79.3,
+    "clickRate": 1.2
+   },
+   {
+    "name": "Abandoned Checkout, Email #3",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 250,
+    "received": 56,
+    "openRate": 50.0,
+    "clickRate": 7.1
+   },
+   {
+    "name": "Abandoned Checkout, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 246,
+    "received": 56,
+    "openRate": 58.9,
+    "clickRate": 3.6
+   },
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 225,
+    "received": 43,
+    "openRate": 123.3,
+    "clickRate": 37.2
+   },
+   {
+    "name": "Cooking Challenge 2",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 85,
+    "received": 4049,
+    "openRate": 69.1,
+    "clickRate": 1.4
+   }
+  ]
+ }
+}

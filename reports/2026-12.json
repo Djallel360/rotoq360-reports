@@ -1,0 +1,142 @@
+{
+ "month": "2026-12",
+ "headline": "The biggest month of the year: 40% of 2026 sales.",
+ "summary": "Store sales reached $673,682 from 4,480 orders. Spend more than tripled, and every $1 brought in more than in November on both Meta and Google.",
+ "store": {
+  "sales": 673682.46,
+  "orders": 4480,
+  "visits": 208507,
+  "lastYear": {
+   "sales": 67372.87,
+   "orders": 380
+  },
+  "days": [
+   13266.89,
+   15201.19,
+   18902.8,
+   19949.58,
+   31047.23,
+   36308.87,
+   24333.32,
+   30112.87,
+   31830.44,
+   32441.03,
+   31086.03,
+   31811.99,
+   37722.37,
+   36040.7,
+   38639.35,
+   27092.95,
+   23604.51,
+   16685.04,
+   14262.49,
+   12567.25,
+   13087.91,
+   10496.25,
+   11315.61,
+   14345.95,
+   19693.97,
+   15125.4,
+   15426.49,
+   13403.03,
+   12466.74,
+   12593.72,
+   12820.49
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 1878,
+    "sales": 299448
+   },
+   {
+    "name": "R-XL",
+    "units": 1495,
+    "sales": 203873
+   },
+   {
+    "name": "R",
+    "units": 494,
+    "sales": 62466
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 218,
+    "sales": 24666
+   },
+   {
+    "name": "RF",
+    "units": 143,
+    "sales": 19824
+   }
+  ]
+ },
+ "meta": {
+  "spend": 65927.7,
+  "revenue": 483089.12,
+  "orders": 3161,
+  "cpm": 11.8,
+  "ctr": 3.6,
+  "title": "Spend up 3.4x, sales nearly 5x higher",
+  "notes": [
+   {
+    "title": "The best return of the year",
+    "text": "Every $1 brought in $7.33, up from $5.01 in November. One order took $20.86 of ads, down from $32.13."
+   },
+   {
+    "title": "Ads got cheaper to show",
+    "text": "Showing ads 1,000 times cost $11.80, the lowest since March. The ads were shown 5.59 million times, up from 1.27 million."
+   },
+   {
+    "title": "More orders, each a little smaller",
+    "text": "The average order went from $161 to $153. Store discounts were larger this month, at 26% of full-price sales."
+   }
+  ],
+  "next": "Shoppers buy less after the holidays. Lower ad spend in steps in January, and keep the budget on ads that bring in at least $5 for every $1."
+ },
+ "google": {
+  "spend": 14757.96,
+  "revenue": 273971.14,
+  "orders": 1785,
+  "cpc": 0.81,
+  "ctr": 2.4,
+  "title": "Spend up 3.7x, sales nearly 5x higher",
+  "notes": [
+   {
+    "title": "Every $1 brought in $18.56",
+    "text": "That was the best return since January, and 2.5 times Meta’s. It has grown every month since September."
+   },
+   {
+    "title": "An order cost less to get",
+    "text": "One order took $8.27 of ads, down from $11.29 in November."
+   },
+   {
+    "title": "More clicks turned into orders",
+    "text": "About 98 of every 1,000 clicks became an order, up from 73 in November."
+   }
+  ],
+  "next": "Keep the budget on the ads that brought in $7 or more for every $1 this year, and review January every week."
+ },
+ "email": {
+  "revenue": 51278,
+  "emailOrders": 292,
+  "smsOrders": 36,
+  "received": 171377,
+  "spend": 430,
+  "title": "Sales doubled November, the previous best",
+  "notes": [
+   {
+    "title": "Automated messages drove the growth",
+    "text": "Sales from messages that send themselves rose 174% from November."
+   },
+   {
+    "title": "Campaign emails nearly doubled",
+    "text": "People received 93% more of them than in November, but they brought in only 9% more sales."
+   },
+   {
+    "title": "A new welcome series",
+    "text": "New sign-ups have received a new set of emails since December 4. It made about $11 for each new subscriber, and the first email earned 91% of that."
+   }
+  ]
+ }
+}

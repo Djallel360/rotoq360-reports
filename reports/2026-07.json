@@ -1,0 +1,217 @@
+{
+ "month": "2026-07",
+ "headline": "July kept the summer peak at $137,203.",
+ "summary": "Orders were level with June at 687. Ad spend rose 13%, and visits reached 55,155.",
+ "store": {
+  "sales": 137203.14,
+  "orders": 687,
+  "visits": 55155,
+  "lastYear": {
+   "sales": 6742.62,
+   "orders": 44
+  },
+  "days": [
+   5431.8,
+   5180.95,
+   3310.87,
+   5163.2,
+   4698.21,
+   5535.45,
+   4091.08,
+   4475.35,
+   3647.61,
+   5048.72,
+   4667.3,
+   6501.09,
+   2913.62,
+   4569.63,
+   3444.74,
+   6852.87,
+   5316.83,
+   4879.15,
+   3695.24,
+   2516.6,
+   3310.96,
+   4040.52,
+   4612.44,
+   5718.76,
+   4186.31,
+   4872.74,
+   3530.17,
+   3767.97,
+   3776.77,
+   3316.56,
+   4129.63
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 277,
+    "sales": 59242
+   },
+   {
+    "name": "R-XL",
+    "units": 189,
+    "sales": 33773
+   },
+   {
+    "name": "R",
+    "units": 55,
+    "sales": 9292
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 58,
+    "sales": 8649
+   },
+   {
+    "name": "PitMaster",
+    "units": 31,
+    "sales": 7709
+   }
+  ]
+ },
+ "meta": {
+  "spend": 23791,
+  "revenue": 101734,
+  "orders": 486,
+  "cpm": 19.04,
+  "ctr": 4.08,
+  "title": "Ad spend up 10%, sales up 3%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $4.28",
+    "text": "In June it was $4.60. Ad spend went from $21,532 to $23,791, and sales from $99,014 to $101,734. That was the lowest return of the year so far."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $48.95 of ads, against $45.72 in June. The price of 1,000 ad views rose to $19.04."
+   },
+   {
+    "title": "More orders, worth $209 each",
+    "text": "The ads brought in 486 orders. June had 471, worth $210 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 2363,
+  "revenue": 25742,
+  "orders": 139,
+  "cpc": 0.5,
+  "ctr": 2.15,
+  "title": "Ad spend up 47%, sales up 8%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $10.89",
+    "text": "In June it was $14.80. Ad spend went from $1,603 to $2,363, and sales from $23,735 to $25,742."
+   },
+   {
+    "title": "Getting an order cost less",
+    "text": "One order took $17.00 of ads, against $18.02 in June. The price of a click fell to $0.50."
+   },
+   {
+    "title": "More orders, worth $185 each",
+    "text": "The ads brought in 139 orders. June had 89, worth $267 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 14229,
+  "smsRevenue": 354,
+  "emailOrders": 75,
+  "smsOrders": 4,
+  "received": 28472,
+  "openRate": 55.6,
+  "clickRate": 3.37,
+  "unsubRate": 0.25,
+  "spend": 390,
+  "flowRevenue": 11178,
+  "campaignRevenue": 3405,
+  "title": "Summer Cookout nearly doubled the emails",
+  "notes": [
+   {
+    "title": "Summer Cookout sale",
+    "text": "Three emails made $3,405, or 23% of sales."
+   },
+   {
+    "title": "Top email",
+    "text": "“Welcome Series, Email #1” made $8,626, or 59% of sales, from 984 emails."
+   },
+   {
+    "title": "Texts added $354",
+    "text": "That was 2% of sales, from 4 orders."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 8626,
+    "received": 984,
+    "openRate": 65.2,
+    "clickRate": 16.7
+   },
+   {
+    "name": "Summer Cookout, July 17",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 1283,
+    "received": 5592,
+    "openRate": 58.3,
+    "clickRate": 2.6
+   },
+   {
+    "name": "Summer Cookout, July 21",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 1162,
+    "received": 12319,
+    "openRate": 44.5,
+    "clickRate": 2.1
+   },
+   {
+    "name": "Summer Cookout, July 30",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 960,
+    "received": 5365,
+    "openRate": 67.3,
+    "clickRate": 3.6
+   },
+   {
+    "name": "Welcome Series, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 856,
+    "received": 785,
+    "openRate": 56.3,
+    "clickRate": 6.5
+   },
+   {
+    "name": "Abandoned Checkout, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 610,
+    "received": 129,
+    "openRate": 50.4,
+    "clickRate": 7.8
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 336
+   },
+   {
+    "name": "Abandoned Checkout, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 303,
+    "received": 112,
+    "openRate": 46.4,
+    "clickRate": 4.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "month": "2026-08",
+ "headline": "Sales slowed after the summer peak.",
+ "summary": "Store sales fell 43% to $77,991 as Meta spend was cut by 42%. No email campaigns were sent.",
+ "store": {
+  "sales": 77990.99,
+  "orders": 401,
+  "visits": 38448,
+  "lastYear": {
+   "sales": 10581.93,
+   "orders": 58
+  },
+  "days": [
+   4765.79,
+   5971.66,
+   4634.3,
+   2648.27,
+   2572.01,
+   3713.49,
+   3993.26,
+   3458.11,
+   4086.39,
+   1563.24,
+   2466.98,
+   5000.96,
+   3232.36,
+   2201.11,
+   2317.83,
+   2223.62,
+   2430.62,
+   894.77,
+   1041.25,
+   1533.71,
+   1124.85,
+   1277.91,
+   2386.92,
+   1532.98,
+   1074.7,
+   2090.34,
+   1679.06,
+   1765.66,
+   2464.77,
+   779.06,
+   1065.01
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 165,
+    "sales": 34814
+   },
+   {
+    "name": "R-XL",
+    "units": 127,
+    "sales": 22456
+   },
+   {
+    "name": "PitMaster",
+    "units": 20,
+    "sales": 4842
+   },
+   {
+    "name": "R",
+    "units": 22,
+    "sales": 3654
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 18,
+    "sales": 2709
+   }
+  ]
+ },
+ "meta": {
+  "spend": 13734.2,
+  "revenue": 52876.01,
+  "orders": 262,
+  "cpm": 16.78,
+  "ctr": 3.52,
+  "title": "Ad spend down 42%, sales down 48%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $3.85",
+    "text": "In July it was $4.28. Ad spend went from $23,791 to $13,734, and sales from $101,734 to $52,876. That was the lowest return of the year so far."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $52.42 of ads, against $48.95 in July. The price of 1,000 ad views fell to $16.78."
+   },
+   {
+    "title": "Fewer orders, worth $202 each",
+    "text": "The ads brought in 262 orders. July had 486, worth $209 each."
+   }
+  ]
+ },
+ "google": {
+  "spend": 3299.76,
+  "revenue": 21190.49,
+  "orders": 114,
+  "cpc": 0.63,
+  "ctr": 1.64,
+  "title": "Ad spend up 40%, sales down 18%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $6.42",
+    "text": "In July it was $10.89. Ad spend went from $2,363 to $3,300, and sales from $25,742 to $21,190. That was the lowest return of the year so far."
+   },
+   {
+    "title": "Getting an order cost more",
+    "text": "One order took $28.95 of ads, against $17.00 in July. The price of a click rose to $0.63."
+   },
+   {
+    "title": "Fewer orders, worth $186 each",
+    "text": "The ads brought in 114 orders. July had 139, worth $185 each."
+   }
+  ]
+ },
+ "email": {
+  "emailRevenue": 5429,
+  "smsRevenue": 333,
+  "emailOrders": 28,
+  "smsOrders": 1,
+  "received": 2852,
+  "openRate": 63.6,
+  "clickRate": 6.81,
+  "unsubRate": 0.21,
+  "spend": 390,
+  "flowRevenue": 5762,
+  "campaignRevenue": 0,
+  "title": "Campaigns paused, automated messages only",
+  "notes": [
+   {
+    "title": "Campaigns were paused",
+    "text": "All $5,762 came from automated messages."
+   },
+   {
+    "title": "Top email",
+    "text": "“Welcome Series, Email #1” made $3,953, or 69% of sales, from 465 emails."
+   },
+   {
+    "title": "Texts added $333",
+    "text": "That was 6% of sales, from 1 order."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 3953,
+    "received": 465,
+    "openRate": 71.4,
+    "clickRate": 13.3
+   },
+   {
+    "name": "Welcome Series, Email #3",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 385,
+    "received": 680,
+    "openRate": 61.0,
+    "clickRate": 4.0
+   },
+   {
+    "name": "Order confirmed text",
+    "kind": "Flow",
+    "channel": "SMS",
+    "revenue": 333
+   },
+   {
+    "name": "Abandoned Checkout, Email #3",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 263,
+    "received": 86,
+    "openRate": 65.1,
+    "clickRate": 5.8
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 225,
+    "received": 74,
+    "openRate": 75.7,
+    "clickRate": 1.4
+   },
+   {
+    "name": "Welcome Email (No Coupon)",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 204,
+    "received": 208,
+    "openRate": 84.1,
+    "clickRate": 12.0
+   },
+   {
+    "name": "Abandoned Checkout, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 174,
+    "received": 82,
+    "openRate": 81.7,
+    "clickRate": 6.1
+   }
+  ]
+ }
+}

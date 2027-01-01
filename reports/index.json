@@ -1,0 +1,42 @@
+{
+ "client": "ROTO-Q 360",
+ "agency": "SQUADZ360",
+ "months": [
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11",
+  "2026-12"
+ ],
+ "pdfs": [
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11",
+  "2026-12",
+  "2026"
+ ],
+ "productImages": {
+  "Family-Q bundle": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/family_1_480x480.jpg?v=1763580846",
+  "R-XL": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/RXL_7_480x480.jpg?v=1763586395",
+  "R": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/R_480x480.jpg?v=1763580167",
+  "RF": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/RF_1_480x480.jpg?v=1763580538",
+  "Basic Set V2": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/Basic_BK_480x480.jpg?v=1763711439",
+  "PitMaster": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/PitMaster_2x-100_480x480.jpg?v=1764056306",
+  "Sausage Rotisserie": "https://cdn.shopify.com/s/files/1/0932/2315/8081/files/Roto-Q_360_Sausage_Rotisserie_480x480.webp?v=1753195252"
+ }
+}

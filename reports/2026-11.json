@@ -1,0 +1,359 @@
+{
+ "month": "2026-11",
+ "headline": "Sales more than doubled, led by Black Friday and Cyber Monday.",
+ "summary": "Five days, November 26 to 30, brought in $78,068 of the $160,494 total. Meta’s budget nearly tripled, and every $1 still brought in $5.",
+ "store": {
+  "sales": 160494.2,
+  "orders": 998,
+  "visits": 58231,
+  "lastYear": {
+   "sales": 27557.23,
+   "orders": 161
+  },
+  "days": [
+   2435.73,
+   2385.54,
+   3790.96,
+   1519.64,
+   2072.73,
+   2881.41,
+   2606.27,
+   2966.46,
+   1939.63,
+   2385.67,
+   1547.65,
+   3282.9,
+   3075.01,
+   3145.55,
+   3626.92,
+   4105.8,
+   3397.21,
+   3703.9,
+   3262.5,
+   5002.02,
+   5042.83,
+   2922.35,
+   4600.15,
+   6005.34,
+   4722.37,
+   7464.71,
+   17044.7,
+   16315.42,
+   14852.44,
+   22390.39
+  ],
+  "products": [
+   {
+    "name": "Family-Q bundle",
+    "units": 434,
+    "sales": 71976
+   },
+   {
+    "name": "R-XL",
+    "units": 238,
+    "sales": 34348
+   },
+   {
+    "name": "R",
+    "units": 97,
+    "sales": 12868
+   },
+   {
+    "name": "Basic Set V2",
+    "units": 101,
+    "sales": 11910
+   },
+   {
+    "name": "PitMaster",
+    "units": 54,
+    "sales": 10497
+   }
+  ]
+ },
+ "meta": {
+  "spend": 19438.59,
+  "revenue": 97443.29,
+  "orders": 605,
+  "cpm": 15.32,
+  "ctr": 3.7,
+  "title": "Budget nearly tripled, and every $1 still brought in $5",
+  "notes": [
+   {
+    "title": "A bigger budget kept working",
+    "text": "Ad spend rose 185% and sales rose 183%. Ads often get less efficient when the budget grows this fast, and these did not."
+   },
+   {
+    "title": "Ads cost more during Black Friday",
+    "text": "Showing ads 1,000 times cost $19.07 from Nov 26 to 30, against about $13.27 before. Many companies advertise that week. People also clicked more, so the higher price paid off."
+   },
+   {
+    "title": "Customers spent less per order",
+    "text": "The average order went from $174 to $161. There were far more orders, and each one was a little smaller."
+   }
+  ],
+  "next": "Keep December ad spend near $436 a day, the level before Black Friday. Add more only while every $1 brings in at least $4."
+ },
+ "google": {
+  "spend": 3986.62,
+  "revenue": 55058.02,
+  "orders": 353,
+  "cpc": 0.83,
+  "ctr": 2.22,
+  "title": "Ad spend up 49%, sales up 215%",
+  "notes": [
+   {
+    "title": "Every $1 brought in $13.81",
+    "text": "In October it was $6.53. This was the best return since June, and nearly three times Meta’s."
+   },
+   {
+    "title": "More visitors bought something",
+    "text": "About 73 of every 1,000 clicks became an order, roughly double October. Each click also cost a little less."
+   },
+   {
+    "title": "Black Friday was exceptional",
+    "text": "From Nov 26 to 30, every $1 brought in $23.29. The rest of the month was strong too, at $10.60."
+   }
+  ],
+  "next": "Raise the budget in small steps in December and check results every week. In September, spending more on this account brought in less."
+ },
+ "email": {
+  "emailRevenue": 23002,
+  "smsRevenue": 1929,
+  "flowRevenue": 14676,
+  "campaignRevenue": 10254,
+  "emailOrders": 137,
+  "smsOrders": 15,
+  "received": 85481,
+  "openRate": 79.6,
+  "clickRate": 2.54,
+  "unsubRate": 0.21,
+  "spend": 430,
+  "title": "More than three times October on 28% more emails",
+  "notes": [
+   {
+    "title": "One email made 44% of sales",
+    "text": "The first welcome email, sent to new sign-ups, made $10,896 from 886 emails. That is about $12.30 each."
+   },
+   {
+    "title": "Holiday emails nearly tripled",
+    "text": "Campaign sales rose from $3,496 to $10,254. The five best were all Thanksgiving and Black Friday emails."
+   },
+   {
+    "title": "Texts worked well on Cyber Monday",
+    "text": "Texts made $1,929, up from $284. One Cyber Monday text alone made $705."
+   }
+  ],
+  "messages": [
+   {
+    "name": "Welcome Series, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 10896,
+    "received": 886,
+    "openRate": 71.8,
+    "clickRate": 14.6
+   },
+   {
+    "name": "Black Friday Public Launch (Re-Adjusted)",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 2035,
+    "received": 5610,
+    "openRate": 78.1,
+    "clickRate": 3.0
+   },
+   {
+    "name": "Black Friday Early Access",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 1588,
+    "received": 4504,
+    "openRate": 57.3,
+    "clickRate": 2.1
+   },
+   {
+    "name": "Thanksgiving Last Push",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 1297,
+    "received": 7810,
+    "openRate": 82.0,
+    "clickRate": 2.1
+   },
+   {
+    "name": "Black Friday Final Push",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 1215,
+    "received": 9385,
+    "openRate": 65.8,
+    "clickRate": 1.5
+   },
+   {
+    "name": "Thanksgiving Launch",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 961,
+    "received": 8061,
+    "openRate": 85.6,
+    "clickRate": 2.8
+   },
+   {
+    "name": "Abandoned Checkout, Email #1",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 953,
+    "received": 134,
+    "openRate": 80.6,
+    "clickRate": 10.4
+   },
+   {
+    "name": "Cyber Monday Launch",
+    "kind": "Campaign",
+    "channel": "Email",
+    "revenue": 784,
+    "received": 9375,
+    "openRate": 50.3,
+    "clickRate": 1.1
+   },
+   {
+    "name": "Cyber Monday Launch text",
+    "kind": "Campaign",
+    "channel": "SMS",
+    "revenue": 705
+   },
+   {
+    "name": "Abandoned Checkout, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 477,
+    "received": 115,
+    "openRate": 65.2,
+    "clickRate": 7.0
+   },
+   {
+    "name": "Browse Abandonment, Email #4",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 189,
+    "received": 114,
+    "openRate": 92.1,
+    "clickRate": 7.0
+   },
+   {
+    "name": "Browse Abandonment, Email #2",
+    "kind": "Flow",
+    "channel": "Email",
+    "revenue": 0,
+    "received": 143,
+    "openRate": 89.5,
+    "clickRate": 5.6
+   }
+  ]
+ },
+ "event": {
+  "name": "Black Friday to Cyber Monday",
+  "peak": "Cyber Monday",
+  "period": "Nov 26–30",
+  "restPeriod": "Nov 1–25",
+  "from": 26,
+  "to": 30,
+  "meta": {
+   "total": {
+    "spend": 8539.84,
+    "revenue": 47301.88,
+    "orders": 303
+   },
+   "days": [
+    {
+     "day": "Nov 26",
+     "label": "Thanksgiving",
+     "spend": 938.65,
+     "revenue": 4507.99,
+     "orders": 30
+    },
+    {
+     "day": "Nov 27",
+     "label": "Black Friday",
+     "spend": 1812.57,
+     "revenue": 9327.5,
+     "orders": 60
+    },
+    {
+     "day": "Nov 28",
+     "label": "Saturday",
+     "spend": 2006.69,
+     "revenue": 10719.77,
+     "orders": 66
+    },
+    {
+     "day": "Nov 29",
+     "label": "Sunday",
+     "spend": 1889.95,
+     "revenue": 9274.61,
+     "orders": 62
+    },
+    {
+     "day": "Nov 30",
+     "label": "Cyber Monday",
+     "spend": 1892.78,
+     "revenue": 13472.01,
+     "orders": 85
+    }
+   ]
+  },
+  "google": {
+   "total": {
+    "spend": 1009.21,
+    "revenue": 23501.07,
+    "orders": 145
+   },
+   "days": [
+    {
+     "day": "Nov 26",
+     "label": "Thanksgiving",
+     "spend": 139.99,
+     "revenue": 1919.6,
+     "orders": 12
+    },
+    {
+     "day": "Nov 27",
+     "label": "Black Friday",
+     "spend": 189.93,
+     "revenue": 5773.55,
+     "orders": 40
+    },
+    {
+     "day": "Nov 28",
+     "label": "Saturday",
+     "spend": 223.57,
+     "revenue": 5071.0,
+     "orders": 31
+    },
+    {
+     "day": "Nov 29",
+     "label": "Sunday",
+     "spend": 248.67,
+     "revenue": 3731.53,
+     "orders": 24
+    },
+    {
+     "day": "Nov 30",
+     "label": "Cyber Monday",
+     "spend": 207.05,
+     "revenue": 7005.39,
+     "orders": 38
+    }
+   ]
+  },
+  "email": {
+   "revenue": 9913,
+   "orders": 64,
+   "received": 29723,
+   "campaignRevenue": 3825,
+   "flowRevenue": 6088,
+   "smsRevenue": 1384,
+   "smsOrders": 11
+  }
+ }
+}
